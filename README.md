@@ -1,4 +1,7 @@
 # Expense_Analysis
+
 ## Project Presentation
-click the link below to view or download the PowerPoint Presentation
-[Expense_Analysis.pptx](Expense_Analysis.pptx)
+
+Click the link below to view or download the PowerPoint presentation.
+
+[Download Presentation](https://raw.githubusercontent.com/DHindhuja/Expense_Analysis/main/Expense_Analysis.pptx)
